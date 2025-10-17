@@ -37,7 +37,7 @@ foreach ($xml->user as $u) {
 <head>
     <meta charset="UTF-8">
     <title>Panel główny</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="header">
