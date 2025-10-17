@@ -27,5 +27,11 @@
         <telefon>603456604</telefon>
         <adres>Lodz, ul. Lesna 25</adres>
     </user>
-    
+    <user>
+        <imie>Zosia</imie>
+        <nazwisko>Smola</nazwisko>
+        <wiek>23</wiek>
+        <telefon>605258644</telefon>
+        <adres>Katowice, ul. Pukowca 32</adres>
+    </user>
 </users>
