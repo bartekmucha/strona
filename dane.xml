@@ -1,0 +1,31 @@
+<users>
+    <user>
+        <imie>Kacper</imie>
+        <nazwisko>Nowacki</nazwisko>
+        <wiek>28</wiek>
+        <telefon>600123901</telefon>
+        <adres>Warszawa, ul. Brzozowa 12</adres>
+    </user>
+    <user>
+        <imie>Maja</imie>
+        <nazwisko>Zielinska</nazwisko>
+        <wiek>34</wiek>
+        <telefon>601234802</telefon>
+        <adres>Kraków, ul. Sloneczna 7</adres>
+    </user>
+     <user>
+        <imie>Adrian</imie>
+        <nazwisko>Kowal</nazwisko>
+        <wiek>21</wiek>
+        <telefon>602345703</telefon>
+        <adres>Poznan, ul. Przemyslowa 3</adres>
+    </user>
+     <user>
+        <imie>Beata</imie>
+        <nazwisko>Karkos</nazwisko>
+        <wiek>41</wiek>
+        <telefon>603456604</telefon>
+        <adres>Lodz, ul. Lesna 25</adres>
+    </user>
+    
+</users>
